@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ragin KP · Data & Analytics Leader</title>
+<meta name="description" content="Ragin KP leads data and analytics teams, working across Power BI, Microsoft Fabric, Azure, SQL and AI assistants.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1c1f24;
+    --muted: #5b6270;
+    --line: #e3e5e8;
+    --paper: #fbfaf7;
+    --card: #ffffff;
+    --accent: #c2410c;
+    --accent-soft: #fff1e8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #ecebe6;
+      --muted: #a3a7af;
+      --line: #2c3038;
+      --paper: #14161a;
+      --card: #1b1e23;
+      --accent: #fb923c;
+      --accent-soft: #2a1d14;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Inter, system-ui, sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+  nav {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 28px 0;
+  }
+  nav .name { font-weight: 600; letter-spacing: .01em; }
+  nav ul { display: flex; gap: 24px; list-style: none; }
+  nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
+  nav a:hover { color: var(--accent); }
+
+  header { padding: 72px 0 64px; border-bottom: 1px solid var(--line); }
+  .eyebrow {
+    color: var(--accent); font-weight: 600; font-size: 14px;
+    text-transform: uppercase; letter-spacing: .12em; margin-bottom: 18px;
+  }
+  h1 {
+    font-family: Fraunces, Georgia, serif; font-weight: 700;
+    font-size: clamp(36px, 6vw, 58px); line-height: 1.1; max-width: 16ch;
+    margin-bottom: 24px;
+  }
+  header p { color: var(--muted); max-width: 60ch; font-size: 19px; }
+  .cta { margin-top: 32px; display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: 11px 20px; border-radius: 8px;
+    font-weight: 500; font-size: 15px; text-decoration: none;
+    border: 1px solid var(--line); color: var(--ink);
+  }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn:hover { transform: translateY(-1px); }
+
+  section { padding: 64px 0; border-bottom: 1px solid var(--line); }
+  h2 {
+    font-family: Fraunces, Georgia, serif; font-weight: 500;
+    font-size: 30px; margin-bottom: 28px;
+  }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 12px; padding: 24px;
+    display: flex; flex-direction: column;
+  }
+  .card h3 { font-size: 18px; font-weight: 600; margin-bottom: 10px; }
+  .card p { color: var(--muted); font-size: 15.5px; flex: 1; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 14px; }
+  .tag {
+    font-size: 12.5px; padding: 3px 9px; border-radius: 99px;
+    background: var(--accent-soft); color: var(--accent); font-weight: 500;
+  }
+  .card a { color: var(--accent); font-size: 15px; font-weight: 500; text-decoration: none; }
+  .card a:hover { text-decoration: underline; }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+  @media (max-width: 720px) { .two { grid-template-columns: 1fr; gap: 32px; } nav ul { display: none; } }
+  .about p { color: var(--muted); margin-bottom: 16px; }
+  .skills { list-style: none; }
+  .skills li { padding: 12px 0; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; }
+  .skills li span:first-child { font-weight: 500; }
+  .skills li span:last-child { color: var(--muted); font-size: 15px; text-align: right; }
+
+  .principles { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px; }
+  .principles div { border-left: 3px solid var(--accent); padding-left: 16px; }
+  .principles h3 { font-size: 17px; margin-bottom: 6px; }
+  .principles p { color: var(--muted); font-size: 15.5px; }
+
+  footer { padding: 56px 0 72px; }
+  footer h2 { margin-bottom: 12px; }
+  footer p { color: var(--muted); margin-bottom: 24px; }
+  .small { font-size: 13px; color: var(--muted); margin-top: 40px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <nav>
+    <div class="name">Ragin KP</div>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <div class="eyebrow">Data &amp; Analytics Leader · Bangalore</div>
+    <h1>Turning operational data into decisions people use.</h1>
+    <p>I lead analytics teams across India and Malaysia. My recent work brings Power BI, Microsoft Fabric and AI assistants together so reports get built faster, stay consistent, and answer the questions the business is actually asking.</p>
+    <div class="cta">
+      <a class="btn primary" href="#work">See the work</a>
+      <a class="btn" href="https://github.com/raginraghav">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/raginraghav/">LinkedIn</a>
+    </div>
+  </header>
+
+  <section id="work">
+    <h2>Selected work</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Multi-agent analytics assistant</h3>
+        <p>An orchestrator agent in Copilot Studio that routes questions to sales, operations and renewals specialists. Each one reasons like a senior analyst, working from what happened to why it happened and what to do next.</p>
+        <div class="tags"><span class="tag">Copilot Studio</span><span class="tag">Agent design</span><span class="tag">Root-cause analysis</span></div>
+        <a href="https://github.com/raginraghav/copilot-analytics-agent">View project →</a>
+      </div>
+      <div class="card">
+        <h3>Power BI prompt library</h3>
+        <p>A structured GitHub Copilot prompt library that standardises the full report lifecycle: building from scratch, improving existing reports, calculations, data modelling and advanced features.</p>
+        <div class="tags"><span class="tag">GitHub Copilot</span><span class="tag">Power BI</span><span class="tag">Team standards</span></div>
+        <a href="https://github.com/raginraghav/powerbi-copilot-prompt-library">View project →</a>
+      </div>
+      <div class="card">
+        <h3>Power BI training programme</h3>
+        <p>A five-module course written for a team new to analytics, taking them from fundamentals through advanced DAX, data modelling, performance tuning and row-level security.</p>
+        <div class="tags"><span class="tag">DAX</span><span class="tag">Data modelling</span><span class="tag">Enablement</span></div>
+        <a href="https://github.com/raginraghav/powerbi-training">View project →</a>
+      </div>
+      <div class="card">
+        <h3>Service task analytics</h3>
+        <p>A reporting model and dashboard design for IT service management: how the data is structured, which KPIs matter, and how to lay out a dashboard operations teams will open every morning.</p>
+        <div class="tags"><span class="tag">ITSM</span><span class="tag">KPI design</span><span class="tag">Microsoft Fabric</span></div>
+        <a href="https://github.com/raginraghav/itsm-service-analytics">View project →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="two">
+      <div class="about">
+        <h2>About</h2>
+        <p>I've spent close to two decades in data and analytics, building reporting and insight for IT operations, presales, HR and renewals.</p>
+        <p>These days I spend most of my time on three things: growing analysts into confident problem-solvers, setting standards that make a team faster, and finding where AI genuinely removes repetitive work.</p>
+        <p>My team has recently moved data loading and more advanced work onto Microsoft Fabric, and I use GitHub Copilot to automate large parts of Power BI report creation end to end.</p>
+      </div>
+      <div>
+        <h2>Toolkit</h2>
+        <ul class="skills">
+          <li><span>Power BI</span><span>DAX, modelling, RLS, performance</span></li>
+          <li><span>Microsoft Fabric</span><span>Lakehouse, data loading, IQ ontology</span></li>
+          <li><span>Azure &amp; SQL</span><span>Data platform, querying, views</span></li>
+          <li><span>Salesforce</span><span>Presales and renewals analytics</span></li>
+          <li><span>AI assistants</span><span>Copilot Studio, GitHub Copilot</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How I work</h2>
+    <div class="principles">
+      <div><h3>Start with the question</h3><p>A report earns its place by answering something specific, not by showing every column available.</p></div>
+      <div><h3>Standards that help</h3><p>Templates and conventions should make a team faster and its output consistent, not add process for its own sake.</p></div>
+      <div><h3>AI for the repetitive parts</h3><p>Let the assistant handle the boilerplate so analysts spend their time on the thinking.</p></div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <h2>Let's talk</h2>
+    <p>Open to conversations about data and analytics leadership.</p>
+    <div class="cta" style="margin-top:0">
+      <a class="btn primary" href="https://www.linkedin.com/in/raginraghav/">Connect on LinkedIn</a>
+    </div>
+    <p class="small">All project data shown on this site and in linked repositories is synthetic.</p>
+  </footer>
+
+</div>
+</body>
+</html>
