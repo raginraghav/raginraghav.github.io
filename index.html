@@ -100,6 +100,29 @@
   .principles h3 { font-size: 17px; margin-bottom: 6px; }
   .principles p { color: var(--muted); font-size: 15.5px; }
 
+  .timeline { list-style: none; position: relative; margin-left: 6px; }
+  .timeline::before { content: ""; position: absolute; left: 0; top: 8px; bottom: 8px; width: 2px; background: var(--line); }
+  .timeline > li { position: relative; padding: 0 0 40px 32px; }
+  .timeline > li:last-child { padding-bottom: 0; }
+  .timeline > li::before {
+    content: ""; position: absolute; left: -6px; top: 7px; width: 14px; height: 14px;
+    border-radius: 50%; background: var(--paper); border: 3px solid var(--accent);
+  }
+  .timeline > li.past::before { border-color: var(--muted); }
+  .when { font-size: 13.5px; font-weight: 600; color: var(--accent); letter-spacing: .04em; text-transform: uppercase; }
+  .timeline > li.past .when { color: var(--muted); }
+  .timeline h3 { font-size: 19px; font-weight: 600; margin: 4px 0 2px; }
+  .where { color: var(--muted); font-size: 15.5px; margin-bottom: 12px; }
+  .timeline p { color: var(--muted); font-size: 15.5px; max-width: 68ch; }
+  .timeline ul.points { margin: 10px 0 0 18px; color: var(--muted); font-size: 15.5px; max-width: 68ch; }
+  .timeline ul.points li { margin-bottom: 6px; }
+  .timeline .tags { margin: 14px 0 0; }
+  .creds { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-top: 56px; }
+  @media (max-width: 720px) { .creds { grid-template-columns: 1fr; gap: 32px; } }
+  .creds h3 { font-size: 17px; margin-bottom: 12px; }
+  .creds ul { list-style: none; }
+  .creds li { padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 15.5px; }
+  .creds li span { display: block; color: var(--muted); font-size: 14px; }
   footer { padding: 56px 0 72px; }
   footer h2 { margin-bottom: 12px; }
   footer p { color: var(--muted); margin-bottom: 24px; }
@@ -114,6 +137,7 @@
     <ul>
       <li><a href="#work">Work</a></li>
       <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -181,6 +205,62 @@
           <li><span>Azure &amp; SQL</span><span>Data platform, querying, views</span></li>
           <li><span>Salesforce</span><span>Presales and renewals analytics</span></li>
           <li><span>AI assistants</span><span>Claude, GitHub Copilot, Copilot Studio</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <ol class="timeline">
+      <!-- Newest role first. Copy an <li> block to add a role; add class="past" for earlier roles. -->
+      <li>
+        <div class="when">2016 – Present</div>
+        <h3>Data Informatics Manager</h3>
+        <div class="where">NTT DATA · Bangalore</div>
+        <p>Lead a distributed analytics team across India and Malaysia, owning enterprise reporting and insight for the business end to end.</p>
+        <ul class="points">
+          <li>Built analytics across IT service delivery, sales and presales, contract renewals, finance, HR and quote-to-cash, using data from ServiceNow, Salesforce and SAP.</li>
+          <li>Set up data governance for quality, security and compliance, and a self-service analytics platform adopted across the business.</li>
+          <li>Brought AI into the analytics practice: an Enterprise 360 data agent in Microsoft Fabric for natural-language questions, Power BI Copilot and smart narratives, and GitHub Copilot to speed up report development.</li>
+          <li>Mentor analysts and work closely with global delivery teams and senior stakeholders.</li>
+        </ul>
+        <div class="tags"><span class="tag">Power BI</span><span class="tag">Microsoft Fabric</span><span class="tag">Azure</span><span class="tag">Salesforce</span><span class="tag">ServiceNow</span><span class="tag">SAP</span></div>
+      </li>
+      <li class="past">
+        <div class="when">2014 – 2016</div>
+        <h3>Senior Business Analyst</h3>
+        <div class="where">HPE (Blue Crimson Payroll) · Bangalore</div>
+        <p>Built automated pricing and financial analysis tools in Excel VBA and SQL Server, and revenue management dashboards that sped up financial decisions.</p>
+      </li>
+      <li class="past">
+        <div class="when">2011 – 2014</div>
+        <h3>MIS Executive</h3>
+        <div class="where">OnMobile Global · Bangalore</div>
+        <p>Analysed revenue and usage for telecom value-added services, helping reduce churn, and produced revenue trend and forecasting reports for emerging markets.</p>
+      </li>
+      <li class="past">
+        <div class="when">2007 – 2011</div>
+        <h3>MIS Executive</h3>
+        <div class="where">Aditya Birla Minacs · Bangalore</div>
+        <p>Automated recurring financial and operational reports in Excel and SQL, and worked with international clients to standardise reporting across many concurrent projects.</p>
+      </li>
+    </ol>
+
+    <div class="creds">
+      <div>
+        <h3>Education</h3>
+        <ul>
+          <li>Advanced Diploma in Software Engineering<span>Institute of Advanced Computer Studies, Bangalore</span></li>
+          <li>Bachelor of Science, Chemistry<span>Kannur University, Kerala</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Certifications &amp; learning</h3>
+        <ul>
+          <li>Communicating for Influence and Impact<span>University of Cambridge</span></li>
+          <li>Power BI Desktop Fundamentals<span>Microsoft Learn</span></li>
+          <li>MCSD · MCAD · MCP<span>Microsoft</span></li>
         </ul>
       </div>
     </div>
